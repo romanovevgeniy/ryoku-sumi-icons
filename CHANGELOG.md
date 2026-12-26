@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Added a ChatGPT knot in ivory and vermilion with five icon names, including `chatgpt` for custom launchers.
+
 ## 1.2.0
 
 - Redrew the application, folder, device and file icons with the Ryoku Sumi palette. The set now has 187 designs covering the same 457 icon names.

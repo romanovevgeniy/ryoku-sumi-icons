@@ -4,7 +4,7 @@
 
 [Русская версия](README.ru.md) · [Full gallery](docs/gallery.svg) · [Icon mapping](coverage.tsv) · [Changelog](CHANGELOG.md)
 
-A dark Linux icon theme inspired by the built-in Ryoku apps. Ivory shapes and vermilion accents keep the icons distinct on dark panels. The set includes **187 designs across 457 SVG files** for applications, folders, drives and file types.
+A dark Linux icon theme inspired by the built-in Ryoku apps. Ivory shapes and vermilion accents keep the icons distinct on dark panels. The set includes **188 designs across 462 SVG files** for applications, folders, drives and file types.
 
 [Browse the 80 new app icons in 1.1.0](docs/new-1.1.0.svg)
 
@@ -36,6 +36,8 @@ bash install.sh rollback
 ```
 
 Rollback returns to the state before the first install, including after an update. Backups live under `~/.local/state/ryoku-sumi`. GTK files edited since installation are left alone. Restore any manually selected shell theme separately.
+
+For a custom ChatGPT web launcher, set `Icon=chatgpt` in its desktop entry. Browser-generated icon names can differ.
 
 ## Contributing
 

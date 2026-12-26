@@ -27,8 +27,8 @@ def save(name,s):
     doc=s+'</svg>'
     ET.fromstring(doc)
     Path('docs/'+name+'.svg').write_text(doc)
-s=canvas(1200,410)+label(54,95,'Ryoku Sumi',68)+label(58,143,'Linux icon theme   /   1.2.0',24,'#d4c8bf')+'<circle cx="1110" cy="88" r="38" fill="#ff5425"/>'
-for i,key in enumerate('pure-color-amnezia org.mozilla.thunderbird kitty pure-color-zed org.gnome.Nautilus ryomanager firefox org.telegram.desktop'.split()):
+s=canvas(1200,410)+label(54,95,'Ryoku Sumi',68)+label(58,143,'Linux icon theme   /   1.2.1',24,'#d4c8bf')+'<circle cx="1110" cy="88" r="38" fill="#ff5425"/>'
+for i,key in enumerate('pure-color-amnezia org.mozilla.thunderbird kitty pure-color-zed org.gnome.Nautilus chatgpt firefox org.telegram.desktop'.split()):
     s+=f'<g transform="translate({47+140*i} 213) scale(1.28)">'+mark((base/'apps'/(key+'.svg')).read_text(),i)+'</g>'
 save('cover',s)
 s=canvas(1200,ceil(len(known)/8)*146+30)

@@ -37,4 +37,8 @@ Rollback returns to the state before the first install, including after an updat
 
 Include the app name, its desktop ID, the exact `Icon=` value and a screenshot. To add an icon, place the SVG under the appropriate `Ryoku-Sumi/scalable/` directory, update the app mapping if applicable and run `python3 gallery.py` followed by `bash install.sh check`.
 
-Independent project. App names and trademarks belong to their respective owners. No affiliation with Ryoku or the represented apps is implied.
+## License
+
+The [MIT License](LICENSE) covers the project code, documentation and original Ryoku Sumi artwork. Keep the copyright and license notice when redistributing the project or substantial portions of it.
+
+Third-party logos and trademarks are excluded and belong to their respective owners. This project is independent of Ryoku and the applications represented here.

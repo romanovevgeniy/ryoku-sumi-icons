@@ -145,3 +145,19 @@ Authenticator	com.belmoussaoui.Authenticator
 Evolution	org.gnome.Evolution
 Joplin	net.cozic.joplin_desktop
 Vesktop	dev.vencord.Vesktop
+Alacritty	alacritty
+Ghostty	com.mitchellh.ghostty
+Foot	foot
+GNOME Terminal	org.gnome.Terminal
+Dolphin	dolphin
+Thunar	thunar
+Blender	blender
+VS Code	code
+Screen Recorder	com.dec05eba.gpu_screen_recorder
+darktable	darktable
+HandBrake	ghb
+Settings	gnome-control-center
+System Monitor	gnome-system-monitor
+Inkscape	inkscape
+Mission Center	missioncenter
+KDE Connect	kdeconnect

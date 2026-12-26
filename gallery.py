@@ -10,6 +10,7 @@ labels={}
 for line in Path('coverage.tsv').read_text().splitlines()[1:]:
     name,key=line.split('\t')
     labels[key]=name
+labels.update(dict(zip("drive-harddisk drive-removable-media media-flash-sd application-zip text-x-script x-office-document application-pdf application-x-rpm x-office-presentation x-office-spreadsheet audio-x-generic image-x-generic text-plain video-x-generic folder-desktop folder-documents folder-download folder-home folder-music folder-network folder folder-pictures folder-templates folder-videos user-trash-full user-trash".split(), "Drive|USB drive|SD card|Archive|Code|Document|PDF|Package|Presentation|Spreadsheet|Audio|Picture|Text|Video|Desktop|Documents|Downloads|Home|Music|Network|Folder|Pictures|Templates|Videos|Full trash|Trash".split("|"))))
 for key in list(labels)+[x.stem for x in files]:
     file=next(base.glob('*/'+key+'.svg'))
     text=file.read_text()
@@ -26,8 +27,8 @@ def save(name,s):
     doc=s+'</svg>'
     ET.fromstring(doc)
     Path('docs/'+name+'.svg').write_text(doc)
-s=canvas(1200,410)+label(54,95,'Ryoku Sumi',68)+label(58,143,'Linux icon theme   /   1.1.1',24,'#d4c8bf')+'<circle cx="1110" cy="88" r="38" fill="#ff5425"/>'
-for i,key in enumerate('firefox org.gnome.Nautilus kitty pure-color-zed org.gnome.Weather ryomanager com.obsproject.Studio org.telegram.desktop'.split()):
+s=canvas(1200,410)+label(54,95,'Ryoku Sumi',68)+label(58,143,'Linux icon theme   /   1.2.0',24,'#d4c8bf')+'<circle cx="1110" cy="88" r="38" fill="#ff5425"/>'
+for i,key in enumerate('pure-color-amnezia org.mozilla.thunderbird kitty pure-color-zed org.gnome.Nautilus ryomanager firefox org.telegram.desktop'.split()):
     s+=f'<g transform="translate({47+140*i} 213) scale(1.28)">'+mark((base/'apps'/(key+'.svg')).read_text(),i)+'</g>'
 save('cover',s)
 s=canvas(1200,ceil(len(known)/8)*146+30)

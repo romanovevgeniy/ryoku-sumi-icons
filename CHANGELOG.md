@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Redrew the application, folder, device and file icons with the Ryoku Sumi palette. The set now has 187 designs covering the same 457 icon names.
+- Separated Alacritty, Ghostty, Foot, GNOME Terminal, Dolphin and Thunar from shared fallback symbols.
+- [Before and after](docs/compare-1.2.0.svg) · [Full gallery](docs/gallery.svg)
+
 ## 1.1.1
 
 - Refined optical alignment and tile edges across all 181 designs.

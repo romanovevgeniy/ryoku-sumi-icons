@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Added [80 application designs](docs/new-1.1.0.svg) covering 215 additional icon names, including native and Flatpak variants.
+- Added individual icons for Writer, Calc, Impress, Draw, Base and Math, plus GoLand, IntelliJ IDEA and PyCharm.
+- Preserved the existing 242 SVG files. Run `bash install.sh update` from the updated checkout for a managed installation.
+
 ## 1.0.2
 
 - Added Help (Yelp) and its icon aliases.

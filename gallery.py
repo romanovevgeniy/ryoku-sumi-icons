@@ -26,7 +26,7 @@ def save(name,s):
     doc=s+'</svg>'
     ET.fromstring(doc)
     Path('docs/'+name+'.svg').write_text(doc)
-s=canvas(1200,410)+label(54,95,'Ryoku Sumi',68)+label(58,143,'Linux icon theme   /   1.0.2',24,'#d4c8bf')+'<circle cx="1110" cy="88" r="38" fill="#ff5425"/>'
+s=canvas(1200,410)+label(54,95,'Ryoku Sumi',68)+label(58,143,'Linux icon theme   /   1.1.0',24,'#d4c8bf')+'<circle cx="1110" cy="88" r="38" fill="#ff5425"/>'
 for i,key in enumerate('firefox org.gnome.Nautilus kitty pure-color-zed org.gnome.Weather ryomanager com.obsproject.Studio org.telegram.desktop'.split()):
     s+=f'<g transform="translate({47+140*i} 213) scale(1.28)">'+mark((base/'apps'/(key+'.svg')).read_text(),i)+'</g>'
 save('cover',s)
@@ -36,3 +36,12 @@ for i,(icon,name) in enumerate(known.items()):
     s+=f'<g transform="translate({x-48} {y})">'+mark(icon,i)+'</g>'
     s+=f'<g text-anchor="middle">'+label(x,y+115,name,min(14,224/len(name)))+'</g>'
 save('gallery',s)
+keys = Path('coverage.tsv').read_text().splitlines()[67:147]
+s = canvas(1200, 1490)
+for i, row in enumerate(keys):
+    name, key = row.split('\t')
+    icon = (base / 'apps' / (key + '.svg')).read_text()
+    x, y = 75 + i % 8 * 150, 20 + i // 8 * 146
+    s += f'<g transform="translate({x-48} {y})">' + mark(icon, i) + '</g>'
+    s += '<g text-anchor="middle">' + label(x, y + 115, name, min(14, 224 / len(name))) + '</g>'
+save('new-1.1.0', s)

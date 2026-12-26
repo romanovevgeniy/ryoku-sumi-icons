@@ -65,3 +65,83 @@ GNOME Tweaks	org.gnome.tweaks
 Extension Manager	com.mattjakeman.ExtensionManager
 Extensions	org.gnome.Extensions
 Help	help-browser
+Chrome	google-chrome
+Chromium	chromium
+Brave	brave-browser
+Edge	microsoft-edge
+Zen	zen
+LibreWolf	librewolf
+Vivaldi	vivaldi
+Tor Browser	torbrowser-launcher
+Discord	discord
+Signal	signal-desktop
+Slack	slack
+Zoom	Zoom
+Element	element
+Spotify	spotify
+VLC	vlc
+Audacity	audacity
+Kdenlive	kdenlive
+Krita	krita
+FreeTube	freetube
+Jellyfin	jellyfin
+Stremio	stremio
+Video Downloader	video-downloader
+Steam	steam
+Heroic	heroic
+Lutris	lutris
+Bottles	bottles
+Wine	wine
+Prism Launcher	org.prismlauncher.PrismLauncher
+RetroArch	retroarch
+Minecraft	minecraft
+ProtonPlus	com.vysp3r.ProtonPlus
+Sober	org.vinegarhq.Sober
+LibreOffice	libreoffice
+Writer	libreoffice-writer
+Calc	libreoffice-calc
+Impress	libreoffice-impress
+Draw	libreoffice-draw
+Base	libreoffice-base
+Math	libreoffice-math
+Okular	okular
+KeePassXC	keepassxc
+Proton VPN	protonvpn
+Nextcloud	Nextcloud
+qBittorrent	qbittorrent
+Transmission	transmission
+Syncthing	syncthing
+FileZilla	filezilla
+Remmina	remmina
+Docker	docker
+Git	git
+GitHub Desktop	github-desktop
+GoLand	goland
+IntelliJ IDEA	idea
+PyCharm	pycharm
+Android Studio	android-studio
+Sublime Text	sublime-text
+Postman	postman
+Insomnia	insomnia
+VSCodium	codium
+Flatseal	com.github.tchx84.Flatseal
+Bazaar	io.github.kolunmi.Bazaar
+Gear Lever	it.mijorus.gearlever
+Fedora Media Writer	org.fedoraproject.MediaWriter
+GParted	gparted
+Timeshift	timeshift
+BleachBit	bleachbit
+VirtualBox	virtualbox
+Konsole	utilities-terminal-kde
+Kate	kate
+Ark	ark
+KDE Discover	plasmadiscover
+GNOME Web	org.gnome.Epiphany
+GNOME Maps	org.gnome.Maps
+GNOME Music	org.gnome.Music
+File Roller	org.gnome.FileRoller
+GNOME Builder	org.gnome.Builder
+Authenticator	com.belmoussaoui.Authenticator
+Evolution	org.gnome.Evolution
+Joplin	net.cozic.joplin_desktop
+Vesktop	dev.vencord.Vesktop

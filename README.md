@@ -4,7 +4,9 @@
 
 [Русская версия](README.ru.md) · [Full gallery](docs/gallery.svg) · [Icon mapping](coverage.tsv) · [Changelog](CHANGELOG.md)
 
-A dark Linux icon theme inspired by the built-in Ryoku apps. Ivory shapes and vermilion accents keep the icons distinct on dark panels. The set includes **101 designs across 242 SVG files** for applications, folders, drives and file types.
+A dark Linux icon theme inspired by the built-in Ryoku apps. Ivory shapes and vermilion accents keep the icons distinct on dark panels. The set includes **181 designs across 457 SVG files** for applications, folders, drives and file types.
+
+[Browse the 80 new app icons in 1.1.0](docs/new-1.1.0.svg)
 
 ## Install
 
@@ -15,7 +17,7 @@ bash install.sh check
 bash install.sh
 ```
 
-Already installed with the Sumi 1.0 installer? Run this from the new folder instead. Both patches are included.
+Already installed with the Sumi 1.0.x installer? Run this from the new folder instead. Both patches are included.
 
 ```bash
 bash install.sh update

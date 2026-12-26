@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+icon-theme.cache
+.sumi-install

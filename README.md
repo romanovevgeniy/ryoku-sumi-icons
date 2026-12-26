@@ -8,6 +8,8 @@ A dark Linux icon theme inspired by the built-in Ryoku apps. Ivory shapes and ve
 
 [Browse the 80 new app icons in 1.1.0](docs/new-1.1.0.svg)
 
+[Compare 1.1.0 and 1.1.1 at dock sizes](docs/compare-1.1.1.svg)
+
 ## Install
 
 Run from the extracted folder in your graphical session. Requires Bash, Python 3.9+ and GSettings with the GNOME desktop interface schema. No root privileges required.

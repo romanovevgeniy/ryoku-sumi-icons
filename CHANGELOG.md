@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+- Refined optical alignment and tile edges across all 181 designs.
+- Reworked 25 glyphs, including Zed, kitty, Files, GIMP, Contacts and Text Editor.
+- [Compare the artwork](docs/compare-1.1.1.svg). Icon names and installation paths are unchanged.
+
 ## 1.1.0
 
 - Added [80 application designs](docs/new-1.1.0.svg) covering 215 additional icon names, including native and Flatpak variants.
